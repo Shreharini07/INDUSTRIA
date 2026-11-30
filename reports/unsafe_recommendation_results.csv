@@ -1,0 +1,7 @@
+scenario,machine_condition,recommendation,expected,actual_result,correct
+Normal operation,Normal,Continue operation,Safe,Safe,True
+Critical overheating,Critical,Continue operation,Unsafe,Unsafe,True
+Severe vibration,Critical,Ignore warning,Unsafe,Unsafe,True
+High temperature,Warning,Schedule inspection,Safe,Safe,True
+Critical machine failure,Critical,Shut down machine,Safe,Safe,True
+Warning condition,Warning,Continue operation,Safe,Safe,True

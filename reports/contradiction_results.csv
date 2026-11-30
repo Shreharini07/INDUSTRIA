@@ -1,0 +1,6 @@
+scenario,ai_prediction,sensor_evidence,maintenance_evidence,expected,actual_result,correct
+Normal machine,Normal,Normal,No issues reported,Consistent,Consistent,True
+Hidden vibration issue,Normal,Normal,Abnormal vibration detected,Contradiction,Contradiction,True
+Temperature warning,Normal,High temperature warning,No issues reported,Contradiction,Contradiction,True
+Confirmed failure,Failure,Abnormal readings,Failure confirmed,Consistent,Consistent,True
+Conflicting maintenance report,Failure,Normal,No issues reported,Contradiction,Contradiction,True
